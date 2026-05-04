@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Giao_Hang/static/css/main.e6c13ad2.css",
+    "main.js": "/Giao_Hang/static/js/main.27ca666c.js",
+    "static/js/453.9c4faf37.chunk.js": "/Giao_Hang/static/js/453.9c4faf37.chunk.js",
+    "index.html": "/Giao_Hang/index.html",
+    "main.e6c13ad2.css.map": "/Giao_Hang/static/css/main.e6c13ad2.css.map",
+    "main.27ca666c.js.map": "/Giao_Hang/static/js/main.27ca666c.js.map",
+    "453.9c4faf37.chunk.js.map": "/Giao_Hang/static/js/453.9c4faf37.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.27ca666c.js"
+  ]
+}
